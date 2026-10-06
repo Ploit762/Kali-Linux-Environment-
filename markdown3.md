@@ -19,6 +19,6 @@
 * DirBuster can also scan for files. In the "File extension" section you can put any file extension that coudl be found during the scan that is connected with directory names within the wordlists. "Ex: .php, .txt, .zip"
 * Another option is the "Be Recursive" option, which is a option that has you find a directory, and then scan within that directory for more files or directories.
 #
-After you completed all the settings that fit what you need for scan, you can then push "Start". Once the scan is complete you can look within the directories that DirBuster came back with for that website, right click on them, and open them in a browser to look through them.
+After you completed all the settings that fit what you need for a scan, you can then push "Start". Once the scan is complete you can look within the directories that DirBuster came back with for that website, right click on them, and open them in a browser to look through them.
 
 
